@@ -1,32 +1,37 @@
 import {mkdirSync, writeFileSync} from 'node:fs';
 
+const root = 'dist/tools/fasttrack-social-funnel';
+const contact = '<a href="mailto:dehbkoclugu@gmail.com">dehbkoclugu@gmail.com</a>';
+const block = (label, title, body, lang = 'tr') => `<section class="features" lang="${lang}"><div><span class="eyebrow section-label">${label}</span><h2>${title}</h2></div><div class="feature-row"><p>${body}</p></div></section>`;
+const hero = (label, title, intro) => `<section class="detail-hero" style="--app-color:#e5eee9;--app-ink:#183831"><div class="detail-copy"><span class="eyebrow">${label}</span><p class="detail-name">FastTrack Social Funnel</p><h1>${title}</h1><p class="detail-description">${intro}</p></div><div class="detail-art"><div class="typographic-art"><span class="art-index">CEY STUDIOS / WINDOWS TOOL</span><strong>Ft<span>.</span></strong><span class="art-name">Social Funnel</span></div></div></section>`;
+
 export function writeSocialFunnelPages(page) {
-  const root = 'dist/tools/fasttrack-social-funnel';
-  const pages = [
-    {
-      path: `${root}/index.html`,
-      base: '../../',
-      title: 'FastTrack Social Funnel — Cey Studios',
-      description: 'FastTrack Social Funnel, Windows için sosyal içerik hazırlama ve inceleme aracıdır.',
-      content: `<section class="hero shell"><span class="eyebrow">Cey Studios / Windows aracı</span><h1>FastTrack<br><em>Social Funnel.</em></h1><p>Çok dilli sosyal kampanyaları Windows üzerinde inceleyip yönetmek için masaüstü aracı.</p><p>TikTok videoları içerik sahibinin onayıyla taslak olarak yüklenir.</p><p><a href="./privacy/">Gizlilik politikası</a> · <a href="./terms/">Kullanım koşulları</a></p></section>`,
-    },
-    {
-      path: `${root}/privacy/index.html`,
-      base: '../../../',
-      title: 'FastTrack Social Funnel Gizlilik Politikası — Cey Studios',
-      description: 'FastTrack Social Funnel Windows aracının gizlilik politikası.',
-      content: `<section class="hero shell"><span class="eyebrow">FastTrack Social Funnel</span><h1>Gizlilik<br><em>politikası.</em></h1><p>Windows masaüstü aracına ilişkin gizlilik bilgileri.</p><p><a href="../">Araca dön</a> · <a href="../terms/">Kullanım koşulları</a></p></section>`,
-    },
-    {
-      path: `${root}/terms/index.html`,
-      base: '../../../',
-      title: 'FastTrack Social Funnel Kullanım Koşulları — Cey Studios',
-      description: 'FastTrack Social Funnel Windows aracının kullanım koşulları.',
-      content: `<section class="hero shell"><span class="eyebrow">FastTrack Social Funnel</span><h1>Kullanım<br><em>koşulları.</em></h1><p>Windows masaüstü aracına ilişkin kullanım koşulları.</p><p><a href="../">Araca dön</a> · <a href="../privacy/">Gizlilik politikası</a></p></section>`,
-    },
-  ];
-  for (const entry of pages) {
-    mkdirSync(entry.path.slice(0, entry.path.lastIndexOf('/')), {recursive: true});
-    writeFileSync(entry.path, page(entry.title, entry.description, entry.content, entry.base));
+  const overview = `<div class="shell">${hero('Cey Studios / Windows masaüstü aracı', 'Kampanyanı gözden geçir.', "FastTrack Social Funnel, Cey Studios'un kendi sosyal hesapları için çok dilli içerik ve medya kampanyalarını Windows üzerinde hazırlayıp inceleyen yerel araçtır. FastTrack mobil sağlık takip uygulamasından ayrıdır.")}
+${block('TikTok bağlantısı', 'Onaylı video taslakları.', 'TikTok Login Kit ile yetkili hesap bağlanır. Content Posting API, içerik sahibinin belirli video sürümüne verdiği onayla videoyu TikTok üzerinde düzenlenebilir taslak olarak yükler. Doğrudan herkese açık paylaşım bu kurulumda etkin değildir.')}
+${block('Çalışma akışı', 'Kontrol operatörde.', 'Kampanya metinleri ve kullanıcı tarafından sağlanan medya yerel çalışma alanında hazırlanır. Yayınlama ancak hesap bağlantıları, medya ve kampanya gözden geçirildikten sonra etkinleştirilir. TikTok için her içerik sürümüne ayrı onay gerekir.')}
+${block('English / Provider review', 'Creator-approved drafts.', 'FastTrack Social Funnel is a Windows desktop tool for reviewing multilingual social campaigns. It connects through official provider authorization. TikTok Login Kit identifies the authorized account; Content Posting API uploads a video as an editable creator-approved draft after approval of that exact content revision. Direct public posting is not enabled in this configuration.', 'en')}
+<section class="more"><div class="section-heading"><h2>Belgeler ve iletişim.</h2></div><p><a class="line-link" href="./privacy/">Gizlilik politikası / Privacy Policy</a></p><p><a class="line-link" href="./terms/">Kullanım koşulları / Terms of Use</a></p><p>İletişim: ${contact}</p></section></div>`;
+
+  const privacy = `<div class="shell">${hero('FastTrack Social Funnel / 23 Ekim 2026', 'Gizlilik politikası.', 'Bu metin, Cey Studios Windows masaüstü sosyal kampanya aracı içindir; mobil FastTrack sağlık takip uygulamasının politikası değildir.')}
+${block('Yerel kayıtlar', 'Cihazında tutulanlar.', 'Kampanya, hesap ve yayın işi meta verileri yerel SQLite veritabanında; içe aktarılan medya yerel çalışma alanında tutulur. OAuth belirteçleri, istemci sırları ve medya barındırma anahtarları Windows Credential Manager içinde saklanır. Veritabanı yalnızca kasa referanslarını tutar. Operatör yerel yedek oluşturabilir.')}
+${block('Dış hizmetler', 'Yetki ve aktarım.', 'Operatör hesap bağladığında TikTok, Meta ve Threads resmi yetkilendirme ve API uç noktaları gerekli hesap bilgilerini işler. İncelenip onaylanan içerik ilgili platforma gönderilir. Medya, operatörün yapılandırdığı herkese açık HTTPS barındırma hizmetine yüklenebilir; bu hizmette saklama ve erişim ayarları operatöre bağlıdır.')}
+${block('Kontrol', 'Erişim ve silme.', 'Operatör bağlantıyı kesebilir, kampanyayı durdurabilir, yerel medya ve yedekleri yönetebilir ve yerel çalışma alanını silebilir. Platforma önceden gönderilen içerik ve barındırılan nesneler ilgili hizmetin araçlarıyla ayrıca yönetilir. Yerel kayıtlar için otomatik silme süresi vaat edilmez. İletişim: ' + contact)}
+${block('English / Privacy Policy', 'Data handling.', 'FastTrack Social Funnel is a Cey Studios Windows desktop campaign tool. Campaign, account and publication metadata are stored in local SQLite; imported media stays in the local workspace. OAuth tokens and client secrets are stored in Windows Credential Manager, while the database holds vault references. The operator may create local backup files. After authorization and content approval, relevant data is sent through official TikTok, Meta and Threads APIs. Media may be uploaded to the operator-configured public HTTPS host. The operator manages local delete actions and provider-hosted content separately; no automatic local retention period is promised. Contact: ' + contact, 'en')}
+<p class="back"><a href="../">← FastTrack Social Funnel</a> · <a href="../terms/">Kullanım koşulları / Terms</a></p></div>`;
+
+  const terms = `<div class="shell">${hero('FastTrack Social Funnel / 23 Ekim 2026', 'Kullanım koşulları.', 'Bu koşullar, Cey Studios Windows masaüstü sosyal kampanya aracı içindir; mobil FastTrack sağlık takip uygulamasının satın alma koşulları değildir.')}
+${block('Yetki ve haklar', 'Hesaplar ve medya.', 'Operatör yalnızca yetkili olduğu sosyal hesapları bağlamalı ve kullanım haklarına sahip olduğu metin, görsel ve videoları yüklemelidir. Üçüncü taraf platform kuralları ve sağlayıcı koşulları ayrıca geçerlidir. Her gönderinin doğruluğu ve hesabın yetkisi operatör tarafından kontrol edilir.')}
+${block('İnceleme', 'Yayın öncesi karar.', 'Kampanya etkinleştirmeden önce içerik, hedef hesap, dil ve medya gözden geçirilmelidir. TikTok için her iş ve içerik sürümüne ayrı onay gerekir; başlangıç akışı düzenlenebilir taslak yükler. Sağlık içerikleri tıbbi tavsiye, teşhis veya tedavi olarak sunulmamalıdır. Sosyal platformların kabulü veya yayın sonucu garanti edilmez.')}
+${block('İletişim', 'Sorular ve değişiklikler.', 'Cey Studios önemli değişikliklerde bu koşulları güncelleyebilir. Güncel metin bu sayfada yayımlanır. Sorular için: ' + contact)}
+${block('English / Terms of Use', 'Operator responsibilities.', 'FastTrack Social Funnel is a Windows desktop tool for Cey Studios social campaigns. The operator must own or be authorized to use connected accounts and have media rights for uploaded text, images and videos. Third-party platform rules apply. Review account, language, content and media before enabling a campaign. Each TikTok video and content revision needs separate creator approval and is initially uploaded as an editable draft. Health content is not medical advice. Provider acceptance or publication is not guaranteed. Contact: ' + contact, 'en')}
+<p class="back"><a href="../">← FastTrack Social Funnel</a> · <a href="../privacy/">Gizlilik politikası / Privacy</a></p></div>`;
+
+  for (const [path, title, description, content, base] of [
+    [`${root}/index.html`, 'FastTrack Social Funnel — Cey Studios', 'FastTrack Social Funnel Windows sosyal kampanya aracı.', overview, '../../'],
+    [`${root}/privacy/index.html`, 'FastTrack Social Funnel Gizlilik Politikası — Cey Studios', 'FastTrack Social Funnel gizlilik politikası ve veri akışları.', privacy, '../../../'],
+    [`${root}/terms/index.html`, 'FastTrack Social Funnel Kullanım Koşulları — Cey Studios', 'FastTrack Social Funnel kullanım koşulları.', terms, '../../../'],
+  ]) {
+    mkdirSync(path.slice(0, path.lastIndexOf('/')), {recursive: true});
+    writeFileSync(path, page(title, description, content, base));
   }
 }
