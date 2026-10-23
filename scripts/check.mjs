@@ -11,3 +11,5 @@ for(const phrase of ['Windows','TikTok','taslak','creator-approved','Privacy','T
 for(const phrase of ['SQLite','Windows Credential Manager','TikTok','Meta','Threads','HTTPS','yedek','silebilir','Social Funnel'])if(!privacy.includes(phrase))throw Error(`Missing Social Funnel privacy copy: ${phrase}`);
 for(const phrase of ['Social Funnel','kullanım haklarına','platform kuralları','Sağlık içerikleri','Terms'])if(!terms.includes(phrase))throw Error(`Missing Social Funnel terms copy: ${phrase}`);
 if(privacy.includes('RevenueCat')||terms.includes('RevenueCat'))throw Error('Mobile tracker policy leaked into Social Funnel pages');
+if(!privacy.includes('kampanya etkinleştirilemez')||!privacy.includes('Instagram ve medya içeren Threads'))throw Error('Privacy copy must explain required media hosting');
+if(!privacy.includes('Account identity data is transferred during OAuth connection'))throw Error('English privacy copy must distinguish OAuth connection from content approval');
