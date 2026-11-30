@@ -2,7 +2,7 @@ import{readFileSync,existsSync,readdirSync}from'node:fs';import{resolve,dirname}
 const walk=p=>readdirSync(p,{withFileTypes:true}).flatMap(d=>d.isDirectory()?walk(p+'/'+d.name):[p+'/'+d.name]);let checked=0;
 for(const path of walk('dist').filter(p=>p.endsWith('.html'))){
  const html=readFileSync(path,'utf8');
- if(!html.includes('lang="tr"')||!html.includes('<h1>'))throw Error(`Missing document structure: ${path}`);
+ if(!/lang="(tr|de)"/.test(html)||!html.includes('<h1>'))throw Error(`Missing document structure: ${path}`);
  if(/[—–]/.test(html))throw Error(`Em/en dash in visible copy: ${path}`);
  for(const [,url]of html.matchAll(/(?:src|href)="([^"]+)"/g)){if(/^(https?:|mailto:|#)/.test(url))continue;let t=url.split('#')[0];if(!t)continue;t=t.startsWith('/')?resolve('dist','.'+t):resolve(dirname(path),t);if(!existsSync(t))throw Error(`Broken reference: ${path} -> ${url}`);checked++;}
 }
