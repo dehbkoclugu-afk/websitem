@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>FastTrack</title>
+<meta property="og:title" content="FastTrack: 16:8 Fasting Timer">
+<script>
+  // iPhone/iPad to the App Store, everyone else to Google Play, nothing rendered.
+  // utm_* tags become the Play install referrer.
+  (function () {
+    var ua = navigator.userAgent || '';
+    if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1)) return location.replace('https://apps.apple.com/app/id6827148085');
+    var PLAY = 'https://play.google.com/store/apps/details?id=com.dehbkoclugu.fasttrack', ref = [];
+    new URLSearchParams(location.search).forEach(function (v, k) { if (/^utm_/.test(k)) ref.push(k + '=' + v); });
+    if (ref.length) PLAY += '&referrer=' + encodeURIComponent(ref.join('&'));
+    location.replace(PLAY);
+  })();
+</script>
+</head>
+<body hidden><h1></h1></body>
+</html>
