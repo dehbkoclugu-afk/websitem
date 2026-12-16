@@ -7,21 +7,21 @@
   },
   "live": [
     {
-      "slug": "hayatini-planla",
-      "name": "Hayatını Planla",
-      "storeName": "Hayatını Planla - Günlük Rutin",
+      "slug": "buddy",
+      "name": "Buddy",
+      "storeName": "Buddy: DEHB Günlük Planlayıcı",
       "package": "com.kedi.dehb_destek",
       "category": "Verimlilik",
       "tint": "#24194f",
       "glow": "#8b6cff",
-      "tagline": "DEHB dostu günlük planlayıcı. Yanında sanal pet Buddy var.",
+      "tagline": "Görevlerini küçük adımlara böl, alışkanlıklarını takip et ve odaklanmak için zaman ayır.",
       "headline": "Gününü planla, Buddy büyüsün.",
-      "description": "Yapılacaklar, alışkanlıklar, su ve ilaç hatırlatıcıları, odak zamanlayıcı ve ruh hâli günlüğü tek uygulamada. Dikkat güçlüğü yaşayanlar için sıfırdan tasarlandı; motivasyonu sanal pet Buddy taşıyor.",
+      "description": "Buddy, DEHB dostu bir günlük planlayıcı. Görevlerini sırala, rutinlerini kur ve odaklanmak için zamanlayıcıyı başlat. Sen görevlerini tamamladıkça sanal arkadaşın Buddy büyür.",
       "rating": "4,6",
-      "reviews": 82,
+      "reviews": 95,
       "downloads": "10 bin+",
-      "version": "16.1.0",
-      "updated": "27 Şubat 2026",
+      "version": "16.2.25",
+      "updated": "16 Aralık 2026",
       "rated": "PEGI 3",
       "highlights": [
         "19+ özellik",
@@ -54,9 +54,9 @@
           "Dikkat eksikliği ve dürtüsellikle yaşayanların günlük rutinini kolaylaştırmak üzere kurgulandı. Her şey tek yerde, dağılmadan."
         ]
       ],
-      "privacy": "https://doc-hosting.flycricket.io/dehb-destek-privacy-policy/411e8954-da4e-4af3-8d9a-47c4512873d4/privacy",
-      "shots": 5,
-      "shotRatio": "640 / 1280",
+      "privacy": "https://dehbkoclugu-afk.github.io/buddy/privacy/",
+      "shots": 8,
+      "shotRatio": "640 / 1138",
       "framed": false,
       "signature": [
         "19+",
