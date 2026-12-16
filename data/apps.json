@@ -46,12 +46,12 @@
           "Akıllı su hatırlatıcıları, doz ve saat yönetimli ilaç hatırlatıcı, uyku düzeni kaydı."
         ],
         [
-          "Zor anlar için",
-          "Nefes egzersizleri, ruh hâli günlüğü ve bunaldığında tek dokunuşla açılan Acil Durum Modu sakinleşme ekranı."
+          "Kısa bir mola",
+          "Ruh hâlini günlüğüne kaydet. Mola vermek istediğinde nefes veya topraklama egzersizlerinden birini seç."
         ],
         [
-          "DEHB için tasarlandı",
-          "Dikkat eksikliği ve dürtüsellikle yaşayanların günlük rutinini kolaylaştırmak üzere kurgulandı. Her şey tek yerde, dağılmadan."
+          "Buddy Premium",
+          "Öğün fotoğraflarından tahmini besin değerlerini gör, kayıtlarını CSV olarak dışa aktar ve Google hesabınla yedekle."
         ]
       ],
       "privacy": "https://dehbkoclugu-afk.github.io/buddy/privacy/",
@@ -99,8 +99,8 @@
           "İştahındaki değişimleri ve yaşadığın yan etkileri gün gün not et."
         ],
         [
-          "Su ve protein",
-          "İçtiğin suyu kaydet ve günlük protein hedefine ne kadar yaklaştığını gör."
+          "Su ve beslenme",
+          "Su tüketimini ve protein hedefini takip et. Öğün fotoğrafını taradığında tahmini protein, lif ve kalori değerlerini görebilirsin."
         ],
         [
           "Kilo geçmişi",
@@ -162,8 +162,12 @@
           "Süre dolunca ses kendiliğinden yavaşça kısılır. Kilit ekranından kontrol edebilirsin."
         ],
         [
-          "Gerçekten çevrimdışı",
-          "Uçakta, uçak modunda, her yerde çalışır. Reklam yok, hesap yok, kayıt yok, analiz SDK'sı yok."
+          "Çevrimdışı dinleme",
+          "Sesleri internet bağlantısı olmadan, hesap açmadan ve reklamsız dinleyebilirsin."
+        ],
+        [
+          "Ücretsiz sesler",
+          "Yağmur, beyaz gürültü, okyanus dalgaları, Alpha ve 432 Hz ücretsiz. Premium ile 31 sesin tamamına erişebilirsin."
         ]
       ],
       "note": "852Hz bir rahatlama aracıdır; hiçbir tıbbi durumu teşhis etmez veya tedavi etmez.",
@@ -210,7 +214,7 @@
         ],
         [
           "Okuma planları",
-          "Planları ilerleme takibiyle tamamla."
+          "Bir okuma planı seç ve tamamladığın bölümleri takip et."
         ],
         [
           "38 dil",
@@ -219,6 +223,10 @@
         [
           "Sakin ve kişisel",
           "Reklam yok, hesap zorunluluğu yok. Dua günlüğün ve tercihlerin cihazında kalır. Hatırlatma saati ve tema senin elinde."
+        ],
+        [
+          "Selaora Plus",
+          "Plus aboneliğiyle tüm okuma planlarına, rehberli dualara ve uyku dualarına erişebilirsin."
         ]
       ],
       "privacy": "https://dehbkoclugu-afk.github.io/Dailyprayer/privacy/",
@@ -250,7 +258,7 @@
       "highlights": [
         "Biyometrik kilit",
         "Veriler cihazda",
-        "TR ve EN"
+        "10 dil"
       ],
       "features": [
         [
@@ -259,7 +267,7 @@
         ],
         [
           "Tahmin takvimi",
-          "Sonraki adet, ovülasyon ve verimli pencere tahminleri; geçmiş kayıtlarınla birlikte takvimde."
+          "Geçmiş kayıtlarına göre tahmini regl ve yumurtlama günlerini takvimde incele."
         ],
         [
           "Belirti ve ruh hâli",
@@ -270,8 +278,12 @@
           "PIN ve biyometrik kilit. Tüm veriler cihazında kalır."
         ],
         [
-          "Senin düzenin",
-          "Karanlık mod, Türkçe ve İngilizce dil desteği."
+          "10 dil seçeneği",
+          "Türkçe ve İngilizce dahil 10 dil arasından seçim yap. Ana ekran widget’ıyla döngünü uygulamayı açmadan takip et."
+        ],
+        [
+          "Ücretsiz özellikler",
+          "Takvimi kullanabilir, uygulamayı not defteri görünümüne geçirebilir ve kayıtlarını ücretsiz dışa aktarabilirsin. Gelişmiş grafik ve analizleri 30 gün ücretsiz deneyebilirsin."
         ]
       ],
       "note": "Tahminler tıbbi tanı veya doğum kontrol yöntemi değildir.",
