@@ -168,9 +168,9 @@
       ],
       "note": "852Hz bir rahatlama aracıdır; hiçbir tıbbi durumu teşhis etmez veya tedavi etmez.",
       "privacy": "https://dehbkoclugu-afk.github.io/neurosound/privacy.html",
-      "shots": 4,
-      "shotRatio": "576 / 1280",
-      "framed": true,
+      "shots": 8,
+      "shotRatio": "720 / 1280",
+      "framed": false,
       "signature": [
         "4",
         "katmana kadar ses karışımı, tamamen çevrimdışı"
@@ -222,9 +222,9 @@
         ]
       ],
       "privacy": "https://dehbkoclugu-afk.github.io/Dailyprayer/privacy/",
-      "shots": 4,
-      "shotRatio": "390 / 844",
-      "framed": true,
+      "shots": 8,
+      "shotRatio": "720 / 1280",
+      "framed": false,
       "signature": [
         "38",
         "dilde arayüz; İncil çevirisini ayrıca seç"
@@ -276,9 +276,9 @@
       ],
       "note": "Tahminler tıbbi tanı veya doğum kontrol yöntemi değildir.",
       "privacy": "https://doc-hosting.flycricket.io/regl-takip-privacy-policy/906e8e66-d53c-4a2d-9f87-9081551244b6/privacy",
-      "shots": 5,
-      "shotRatio": "591 / 1280",
-      "framed": true,
+      "shots": 6,
+      "shotRatio": "720 / 1280",
+      "framed": false,
       "signature": [
         "PIN",
         "ve biyometrik kilit; veriler yalnızca cihazında"
