@@ -64,66 +64,63 @@
       ]
     },
     {
-      "slug": "fasttrack",
-      "name": "FastTrack",
-      "storeName": "FastTrack: Aralıklı Oruç",
+      "slug": "lumi",
+      "name": "Lumi",
+      "storeName": "Lumi: GLP-1 Doz Takibi",
       "package": "com.dehbkoclugu.fasttrack",
       "category": "Sağlık ve Fitness",
-      "tint": "#3a0a14",
-      "glow": "#ff3b55",
-      "tagline": "Aralıklı oruç zamanlayıcısı; su, kilo ve ilerleme takibi.",
-      "headline": "Ritmini bul. Kendine geri dön.",
-      "description": "Saniyeler içinde orucu başlat, geçen ve kalan süreyi gör. Su, öğün ve kilo kayıtlarını sade ve sakin tek bir uygulamada tut; ilerlemeni raporlarla izle.",
+      "tint": "#063438",
+      "glow": "#10b49c",
+      "tagline": "GLP-1 dozlarını, enjeksiyon bölgelerini ve yan etkileri tek bir günlükte takip et.",
+      "headline": "Son dozun ne zamandı?",
+      "description": "GLP-1 dozlarını kaydet, son enjeksiyon bölgeni haritada gör ve belirtilerini not et. Son 30 günün özetini doktorunla paylaş.",
       "rating": "5,0",
-      "reviews": 7,
+      "reviews": 9,
       "downloads": "1 bin+",
-      "version": "1.2.9",
-      "updated": "29 Ekim 2026",
+      "version": "2.0.1",
+      "updated": "12 Aralık 2026",
       "rated": "PEGI 3",
       "highlights": [
-        "8 oruç planı",
-        "Android widget",
-        "Gemini yemek analizi"
+        "Doz günlüğü",
+        "Belirti takibi",
+        "30 günlük özet"
       ],
       "features": [
         [
-          "Sekiz oruç planı",
-          "12:12, 16:8, 18:6, 20:4, OMAD, 5:2, Eat-Stop-Eat ve Warrior. İlerlemeni, hedefini ve tahmini bitiş saatini canlı takip et."
+          "Doz günlüğü",
+          "Günlük veya haftalık dozlarını kaydet, hatırlatıcı kur ve kalan kalem sayısını takip et."
         ],
         [
-          "Metabolik yolculuk",
-          "Anabolik, katabolik, yağ yakımı, ketoz ve otofaji aşamalarını genel hatlarıyla gör. Zorlandığında son saat desteğiyle ara ver, su iç, nefes al."
+          "Enjeksiyon bölgeleri",
+          "Son enjeksiyonunu nereye yaptığını vücut haritasında gör."
         ],
         [
-          "Günlük kayıtlar",
-          "Su tüketimi, öğünler, kalori, protein, karbonhidrat ve yağ. Kilo, hedef kilo ve VKİ geçmişi."
+          "Belirti takibi",
+          "İştahındaki değişimleri ve yaşadığın yan etkileri gün gün not et."
         ],
         [
-          "Raporlar",
-          "Haftalık, aylık ve yıllık görünüm: toplam oruç, ortalama süre, tamamlama oranı, seriler, ısı haritaları ve kilo eğilimi."
+          "Su ve protein",
+          "İçtiğin suyu kaydet ve günlük protein hedefine ne kadar yaklaştığını gör."
         ],
         [
-          "Hatırlatıcılar ve widget",
-          "Aşamalar, sıvı alımı ve yeme aralıkları için isteğe bağlı bildirimler. Ana ekran widget'ında kalan süre ve mevcut aşama."
+          "Kilo geçmişi",
+          "Kilo değişimini doz kayıtlarınla birlikte incele."
         ],
         [
-          "Baskısız motivasyon",
-          "XP, görevler, rozetler ve kişisel rekorlar. Sakin Oyunlaştırma ile lig baskısını kapat, Oruç Tekrarı ile seansını paylaş."
-        ],
-        [
-          "FastTrack Premium",
-          "Altı gelişmiş plan, Google Gemini destekli yemek fotoğrafı analizi ve reklamsız deneyim. Fotoğraflar FastTrack sunucularında saklanmaz."
+          "Doktor görüşmesi",
+          "Son 30 günün özetini tek sayfada gör ve doktorunla paylaş."
         ]
       ],
-      "note": "FastTrack genel sağlıklı yaşam bilgisi sunar; teşhis veya tedavi amacı taşımaz. Sağlık sorunun varsa oruca başlamadan önce bir uzmana danış.",
+      "note": "Lumi kişisel bir kayıt günlüğüdür. Tıbbi tavsiye, teşhis, tedavi veya doz önerisi vermez.",
       "privacy": "https://fasting-app-mauve.vercel.app/privacy/",
-      "shots": 8,
+      "shots": 6,
       "shotRatio": "720 / 1280",
       "framed": false,
       "signature": [
-        "16:8",
-        "ve yedi oruç planı daha, canlı aşama takibiyle"
-      ]
+        "30 gün",
+        "doz ve belirti kayıtların tek sayfada"
+      ],
+      "appStore": "https://apps.apple.com/app/id6827148085"
     },
     {
       "slug": "neurosound",
