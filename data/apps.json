@@ -14,9 +14,9 @@
       "category": "Verimlilik",
       "tint": "#24194f",
       "glow": "#8b6cff",
-      "tagline": "Görevlerini küçük adımlara böl, alışkanlıklarını takip et ve odaklanmak için zaman ayır.",
+      "tagline": "Görevlerini küçük adımlara böl, rutinlerini oluştur ve Buddy ile ilerlemeni takip et.",
       "headline": "Gününü planla, Buddy büyüsün.",
-      "description": "Buddy, DEHB dostu bir günlük planlayıcı. Görevlerini sırala, rutinlerini kur ve odaklanmak için zamanlayıcıyı başlat. Sen görevlerini tamamladıkça sanal arkadaşın Buddy büyür.",
+      "description": "DEHB dostu günlük planlayıcıda önceliklerini belirle, hatırlatıcı kur ve Pomodoro sayacıyla çalışma molalarını planla. Tamamladığın görevler ve sürdürdüğün alışkanlıklar Buddy’nin büyümesine yardımcı olur.",
       "rating": "4,6",
       "reviews": 95,
       "downloads": "10 bin+",
@@ -24,14 +24,14 @@
       "updated": "16 Aralık 2026",
       "rated": "PEGI 3",
       "highlights": [
-        "19+ özellik",
-        "33 Buddy animasyonu",
-        "DEHB dostu"
+        "Günlük plan",
+        "Alışkanlık takibi",
+        "Odak zamanlayıcısı"
       ],
       "features": [
         [
           "Buddy, motivasyon arkadaşın",
-          "Görevlerini tamamladıkça büyüyen sanal pet. 33 animasyon, beş durum göstergesi (mutluluk, enerji, sağlık, açlık, temizlik), seriler ve başarımlar. Seni adınla çağırır."
+          "Görevlerini tamamladıkça ve su içtikçe Buddy’nin bakımına katkıda bulun. Ana ekranında nasıl hissettiğini gör."
         ],
         [
           "Görevler ve alışkanlıklar",
@@ -59,8 +59,8 @@
       "shotRatio": "640 / 1138",
       "framed": false,
       "signature": [
-        "19+",
-        "özellik tek uygulamada; görevler, alışkanlıklar, su, ilaç, uyku, odak"
+        "50",
+        "başarım kazanabilir, Buddy’nin gelişimini ana ekranından izleyebilirsin."
       ]
     },
     {
@@ -71,9 +71,9 @@
       "category": "Sağlık ve Fitness",
       "tint": "#063438",
       "glow": "#10b49c",
-      "tagline": "GLP-1 dozlarını, enjeksiyon bölgelerini ve yan etkileri tek bir günlükte takip et.",
+      "tagline": "GLP-1 dozlarını ve belirtilerini kaydet, son enjeksiyon bölgeni haritada gör.",
       "headline": "Son dozun ne zamandı?",
-      "description": "GLP-1 dozlarını kaydet, son enjeksiyon bölgeni haritada gör ve belirtilerini not et. Son 30 günün özetini doktorunla paylaş.",
+      "description": "Doz hatırlatıcıları kur, kalem stokunu kontrol et ve gün içinde su ile protein tüketimini takip et. Doktor görüşmen için son 30 günün kayıtlarını tek sayfada özetle.",
       "rating": "5,0",
       "reviews": 9,
       "downloads": "1 bin+",
@@ -125,19 +125,19 @@
     {
       "slug": "neurosound",
       "name": "852Hz",
-      "storeName": "852Hz",
+      "storeName": "852Hz: Solfeggio ve Binaural",
       "package": "com.dehbkoclugu.neurosound",
-      "category": "Müzik ve Ses",
+      "category": "Sağlık ve Fitness",
       "tint": "#0d1822",
       "glow": "#7fb4e0",
-      "tagline": "Uyku, odak ve rahatlama için tamamen çevrimdışı sesler.",
+      "tagline": "Uykuya dalarken veya çalışırken doğa seslerini, beyaz gürültüyü ve binaural ritimleri çevrimdışı dinle.",
       "headline": "Dünyanın sesini kıs.",
-      "description": "Bir sese dokun ve dinle ya da dört katmana kadar kendi karışımını yap: 852 Hz üstüne yağmur, binaural ritimle okyanus. Süre dolunca ses yavaşça kısılır. Reklam yok, hesap yok.",
-      "rating": null,
-      "reviews": 0,
-      "downloads": "5+",
-      "version": "1.0.0",
-      "updated": "1 Kasım 2026",
+      "description": "Yağmur sesiyle çalış, okyanus dalgalarıyla uykuya hazırlan. Zamanlayıcı süre dolarken sesi yavaşça kısar. Premium ile dört sesi bir araya getirip her birinin düzeyini ayrı ayarlayabilirsin.",
+      "rating": "4,8",
+      "reviews": 23,
+      "downloads": "100+",
+      "version": "1.0.7",
+      "updated": "4 Aralık 2026",
       "rated": "PEGI 3",
       "highlights": [
         "Tamamen çevrimdışı",
@@ -155,7 +155,7 @@
         ],
         [
           "Dört kanallı mikser",
-          "Dört sese kadar katman oluştur, seviyelerini ayarla, favori karışımlarını kaydet."
+          "Premium ile dört kanala kadar ses ekle, ses düzeylerini ayrı ayrı ayarla ve karışımlarını kaydet."
         ],
         [
           "Uyku zamanlayıcısı",
@@ -173,7 +173,7 @@
       "framed": false,
       "signature": [
         "4",
-        "katmana kadar ses karışımı, tamamen çevrimdışı"
+        "ses kanalını Premium mikserde bir araya getir."
       ],
       "appStore": "https://apps.apple.com/app/id6830692340"
     },
@@ -185,14 +185,14 @@
       "category": "Kitaplar ve Referans",
       "tint": "#141829",
       "glow": "#e8b84a",
-      "tagline": "Günlük İncil ayetleri, rehberli dualar, okuma planları ve iman günlüğü.",
+      "tagline": "Günün ayetini oku, rehberli duaları takip et ve şükrettiklerini günlüğüne yaz.",
       "headline": "Her gün birkaç dakika, sana ait.",
-      "description": "Kutsal Kitap'la sakin ve düzenli zaman geçirmen için tasarlanmış reklamsız bir dua uygulaması. Oku, dua et, düşün; şükran notlarını günlüğünde sakla.",
+      "description": "İncil’i indirip çevrimdışı oku, sevdiğin ayetleri işaretle ve desteklenen çevirilerde bölümleri dinle. Reklamsız Selaora’da hesap açmadan dua günlüğü tutabilirsin.",
       "rating": null,
       "reviews": 0,
-      "downloads": "10+",
-      "version": "1.0.2",
-      "updated": "29 Eylül 2026",
+      "downloads": "100+",
+      "version": "1.2.0",
+      "updated": "13 Aralık 2026",
       "rated": "PEGI 3",
       "highlights": [
         "38 dil",
@@ -233,14 +233,14 @@
     {
       "slug": "regl-takip",
       "name": "Döngü Takip",
-      "storeName": "Döngü Takip : Regl Takvimi",
+      "storeName": "Döngü Takip: Regl & Yumurtlama",
       "package": "com.regl.regl_takip",
       "category": "Sağlık ve Fitness",
       "tint": "#3a1d2c",
       "glow": "#ff9a5a",
-      "tagline": "Adet döngünü kolayca takip et, bedenini daha iyi tanı.",
+      "tagline": "Regl günlerini ve belirtilerini kaydet, tahmini yumurtlama tarihini takvimde gör.",
       "headline": "Döngünü tanı, kendine sahip çık.",
-      "description": "Döngü fazın, sonraki adet, ovülasyon ve verimli pencere tahminleri tek ekranda. Belirtilerini ve ruh hâlini kaydet; verilerin PIN ve biyometrik kilitle cihazında kalsın.",
+      "description": "Döngü geçmişini, ruh hâlini ve bazal vücut ısını bir arada izle. Kayıtların cihazında şifreli olarak saklanır. İstersen doktorunla paylaşmak için PDF özeti oluştur.",
       "rating": null,
       "reviews": 0,
       "downloads": "100+",
