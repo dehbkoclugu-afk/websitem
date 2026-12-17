@@ -248,7 +248,7 @@
       "glow": "#ff9a5a",
       "tagline": "Regl günlerini ve belirtilerini kaydet, tahmini yumurtlama tarihini takvimde gör.",
       "headline": "Döngünü tanı, kendine sahip çık.",
-      "description": "Döngü geçmişini, ruh hâlini ve bazal vücut ısını bir arada izle. Kayıtların cihazında şifreli olarak saklanır. İstersen doktorunla paylaşmak için PDF özeti oluştur.",
+      "description": "Döngü geçmişini, ruh hâlini ve bazal vücut ısını bir arada izle. Kayıtların cihazında AES-256 ile şifreli saklanır. İstersen doktorunla paylaşmak için ücretsiz PDF, CSV, ICS veya şifreli yedek oluştur.",
       "rating": null,
       "reviews": 0,
       "downloads": "100+",
@@ -278,16 +278,16 @@
           "PIN ve biyometrik kilit. Tüm veriler cihazında kalır."
         ],
         [
-          "10 dil seçeneği",
-          "Türkçe ve İngilizce dahil 10 dil arasından seçim yap. Ana ekran widget’ıyla döngünü uygulamayı açmadan takip et."
+          "10 dil, Health Connect & widget",
+          "Türkçe ve İngilizce dahil 10 dil arasından seçim yap. İsteğe bağlı çift yönlü Health Connect eşitlemesi ve ana ekran widget’ıyla döngünü uygulamayı açmadan takip et."
         ],
         [
           "Ücretsiz özellikler",
-          "Takvimi kullanabilir, uygulamayı not defteri görünümüne geçirebilir ve kayıtlarını ücretsiz dışa aktarabilirsin. Gelişmiş grafik ve analizleri 30 gün ücretsiz deneyebilirsin."
+          "Takvimi kullanabilir, uygulamayı ücretsiz not defteri görünümüne (kılık değiştirme) geçirebilir ve PDF/CSV/ICS kayıtlarını ücretsiz dışa aktarabilirsin. Gelişmiş grafik ve analizleri 30 gün ücretsiz deneyebilirsin."
         ]
       ],
       "note": "Tahminler tıbbi tanı veya doğum kontrol yöntemi değildir.",
-      "privacy": "https://doc-hosting.flycricket.io/regl-takip-privacy-policy/906e8e66-d53c-4a2d-9f87-9081551244b6/privacy",
+      "privacy": "https://dehbkoclugu-afk.github.io/regl-takip/",
       "shots": 6,
       "shotRatio": "720 / 1280",
       "framed": false,
