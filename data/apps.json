@@ -132,30 +132,44 @@
   },
   {
     "slug": "regl-takip",
-    "name": "Regl Takip",
+    "name": "Döngü Takip: Regl & Yumurtlama",
     "category": "Sağlık & yaşam",
     "color": "#f4d7e0",
     "ink": "#602840",
-    "headline": "Döngünü daha iyi tanı.",
-    "description": "Adet takvimi, belirti kayıtları ve kişisel döngü geçmişi. Kendi bedenini kendi kayıtlarınla takip et.",
+    "headline": "Döngünü gizlilikle takip et.",
+    "description": "%100 çevrimdışı, AES-256 şifreli regl, yumurtlama ve BBT takipçisi. Ücretsiz Kılık Değiştirme Modu, PDF/CSV/ICS dışa aktarım ve 10 dil desteği.",
     "features": [
       [
-        "Döngü takvimi",
-        "Geçmiş kayıtlarını ve kayıtlarına dayalı tahminleri birlikte gör."
+        "Akıllı döngü & yumurtlama tahmini",
+        "Kayıtlarına göre döngü süresini otomatik öğrenir; sonraki adet, doğurganlık penceresi, ovülasyon ve yıllık görünümü tek yerde sunar."
       ],
       [
-        "Belirti ve ruh hâli",
-        "Günlük değişimlerini not al, zaman içindeki örüntüleri incele."
+        "Ücretsiz Kılık Değiştirme & PIN kilidi",
+        "Uygulama adını ve simgesini gerçekten çalışan bir Not Defteri'ne çevir; tuzlu PBKDF2 PIN, biyometri ve ekran görüntüsü korumasıyla güvende kal."
       ],
       [
-        "Kişisel kayıtlar",
-        "Verilerini cihazında tut; gerektiğinde özetini dışa aktar."
+        "%100 çevrimdışı şifreli depolama",
+        "Hesap zorunluluğu ve bulut takibi yok. Tüm sağlık kayıtların yalnızca cihazında AES-256 ile şifreli tutulur."
+      ],
+      [
+        "4 mod, BBT/LH ve 25+ belirti",
+        "Regl Takibi, Hamile Kalmaya Çalışma (TTC + LH), Doğum Kontrol Hapı ve Gebelik modları; akış, ruh hâli, uyku, su ve ilaç hatırlatıcıları."
+      ],
+      [
+        "Ücretsiz PDF, CSV, ICS & şifreli yedek",
+        "Doktor ziyaretleri için PDF özeti, CSV tablosu, ICS takvim dosyası ve parolalı şifreli yedeklerini hiçbir ücret duvarı olmadan dışa aktar."
+      ],
+      [
+        "Health Connect, widget & 10 dil",
+        "İsteğe bağlı çift yönlü Health Connect eşitlemesi, iki boy ana ekran widget'ı, renk körü dostu desenler ve 10 dil desteği."
       ]
     ],
-    "note": "Tahminler tıbbi tanı veya doğum kontrol yöntemi değildir.",
+    "note": "Tahminler yalnızca bilgilendirme amaçlıdır; tıbbi tanı veya doğum kontrol yöntemi değildir.",
     "repo": "regl-takip",
-    "storeUrl": null,
-    "image": null
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.regl.regl_takip",
+    "privacyUrl": "https://dehbkoclugu-afk.github.io/regl-takip/",
+    "image": "regl-takip.png",
+    "icon": "regl-takip-icon.png"
   },
   {
     "slug": "fal",
