@@ -1,0 +1,21 @@
+# CEY Studio
+
+> Independent mobile app studio (https://ceystudios.com.tr) building privacy-respecting Android and iOS apps.
+
+## Live Apps
+
+- **Buddy: DEHB Günlük Planlayıcı** (`com.kedi.dehb_destek`): Görevlerini küçük adımlara böl, rutinlerini oluştur ve Buddy ile ilerlemeni takip et. Page: https://ceystudios.com.tr/apps/buddy/ · Google Play: https://play.google.com/store/apps/details?id=com.kedi.dehb_destek
+- **Lumi: GLP-1 Doz Takibi** (`com.dehbkoclugu.fasttrack`): GLP-1 dozlarını ve belirtilerini kaydet, son enjeksiyon bölgeni haritada gör. Page: https://ceystudios.com.tr/apps/lumi/ · Google Play: https://play.google.com/store/apps/details?id=com.dehbkoclugu.fasttrack
+- **852Hz: Solfeggio ve Binaural** (`com.dehbkoclugu.neurosound`): Uykuya dalarken veya çalışırken doğa seslerini, beyaz gürültüyü ve binaural ritimleri çevrimdışı dinle. Page: https://ceystudios.com.tr/apps/neurosound/ · Google Play: https://play.google.com/store/apps/details?id=com.dehbkoclugu.neurosound
+- **Selaora: Günlük Dua ve İncil** (`com.lumen.dailyprayer`): Günün ayetini oku, rehberli duaları takip et ve şükrettiklerini günlüğüne yaz. Page: https://ceystudios.com.tr/apps/selaora/ · Google Play: https://play.google.com/store/apps/details?id=com.lumen.dailyprayer
+- **Döngü Takip: Regl & Yumurtlama** (`com.regl.regl_takip`): Regl günlerini ve belirtilerini kaydet, tahmini yumurtlama tarihini takvimde gör. Page: https://ceystudios.com.tr/apps/regl-takip/ · Google Play: https://play.google.com/store/apps/details?id=com.regl.regl_takip
+
+## Detailed AI Summaries
+
+- Döngü Takip (Private Period & Cycle Tracker): https://dehbkoclugu-afk.github.io/regl-takip/llms.txt
+
+## Contact
+
+- Email: dehbkoclugu@gmail.com
+- Google Play Developer: https://play.google.com/store/apps/developer?id=CEY+Studio
+- GitHub: https://github.com/dehbkoclugu-afk
