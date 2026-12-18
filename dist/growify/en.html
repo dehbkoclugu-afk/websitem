@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  
+  <title>Growify · Plant care</title>
+  <meta name="description" content="Take a photo of your plant, explore possible causes, and follow a calm step-by-step care plan.">
+  <link rel="icon" href="play-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="en.html"><img src="play-icon.png" alt="">Growify</a>
+    <nav>
+      <a href="#demo">How it works</a>
+      <a href="support.html">Support</a>
+      <a href="index.html" hreflang="tr">TR</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Read the<br><em>leaves.</em></h1>
+        <p>A yellow leaf, a new spot… Take a photo, explore possible causes, and follow what your plant needs today with a clear plan.</p>
+        <a class="pill" href="#demo">Explore the app ↓</a>
+      </div>
+      <div class="stage">
+        <img class="phone" src="en-phone-today.png" alt="Growify Today screen">
+      </div>
+    </section>
+
+    <section class="steps" id="demo">
+      <div>
+        <h2>From one photo to a daily routine</h2>
+        <p>Answer questions about leaves and soil. Review your rescue plan, check off care tasks, and follow changes with fresh photos.</p>
+        <div class="tabs">
+          <button type="button" aria-pressed="true" data-src="en-phone-camera.png">Photo</button>
+          <button type="button" aria-pressed="false" data-src="en-phone-plan.png">Plan</button>
+          <button type="button" aria-pressed="false" data-src="en-phone-care.png">Tasks</button>
+          <button type="button" aria-pressed="false" data-src="en-phone-plants.png">Collection</button>
+        </div>
+        <small>Sample records shown. AI can make mistakes. Analysis requires age 18+ and permission to share. Full access requires a subscription.</small>
+      </div>
+      <img id="screen" src="en-phone-camera.png" alt="Photo screen">
+    </section>
+
+    <section class="faq">
+      <h2>Common questions</h2>
+      <details>
+        <summary>How do I take a useful photo?</summary>
+        <p>Use daylight. Photograph the whole plant and then the affected leaf. Keep faces, addresses and documents out of frame. You can also choose a photo from your library.</p>
+      </details>
+      <details>
+        <summary>Why won’t analysis start?</summary>
+        <p>Check your connection and monthly allowance. You must be 18 or older and authorize sharing with Google Gemini.</p>
+      </details>
+      <details>
+        <summary>How do I restore access?</summary>
+        <p>Sign in to the store account used to purchase and restore purchases on the subscription screen. Plant records stay on your device and will not be restored with your subscription.</p>
+      </details>
+      <details>
+        <summary>How do I cancel?</summary>
+        <p>Select Growify under Subscriptions in your Google Play or Apple account. Uninstalling does not stop renewal.</p>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="en.html"><img src="play-icon.png" alt="">Growify</a>
+    <nav>
+      <a href="privacy.html">Privacy notice</a>
+      <a href="terms.html">Terms of use</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <a href="mailto:dehbkoclugu@gmail.com">dehbkoclugu@gmail.com</a>
+    <small>© 2026 CEY Studio</small>
+  </footer>
+  <script>
+    const shot = document.querySelector('#screen');
+    const buttons = document.querySelectorAll('.tabs button');
+    for (const b of buttons) {
+      b.onclick = () => {
+        for (const a of buttons) a.setAttribute('aria-pressed', String(a === b));
+        shot.src = b.dataset.src;
+        shot.alt = b.innerText;
+      };
+    }
+  </script>
+</body>
+</html>
