@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Selaora</title>
+<meta property="og:title" content="Selaora">
+<meta property="og:image" content="https://ceystudios.com.tr/assets/play/selaora/icon.webp">
+<script>
+  // Straight to Google Play, nothing rendered. utm_* tags become the install referrer.
+  (function () {
+    var PLAY = 'https://play.google.com/store/apps/details?id=com.lumen.dailyprayer', ref = [];
+    new URLSearchParams(location.search).forEach(function (v, k) { if (/^utm_/.test(k)) ref.push(k + '=' + v); });
+    if (ref.length) PLAY += '&referrer=' + encodeURIComponent(ref.join('&'));
+    location.replace(PLAY);
+  })();
+</script>
+<meta http-equiv="refresh" content="0;url=https://play.google.com/store/apps/details?id=com.lumen.dailyprayer">
+</head>
+<body hidden><h1></h1></body>
+</html>
